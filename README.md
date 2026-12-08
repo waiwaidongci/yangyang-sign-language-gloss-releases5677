@@ -46,6 +46,7 @@ service/             业务服务包
     journal.py         Prepare evidence packets and append immutable publication events.
     postings.py        Build structured posting keys incrementally from admitted evidence mutations.
     semantics.py       Locate a media segment by observable sign components and ordered movement.
+    practice.py        Arrange class practice: one primary clip per movement and per plan, with gap and variant diagnosis.
     withdrawals.py     Maintain corrective incident overlays separately from immutable releases.
     workflow.py        Wire publication, operator review and online evidence retrieval.
 tests/               领域规则、持久化、HTTP 与 CLI 的回归测试
@@ -62,5 +63,6 @@ Makefile             test、demo 和 run 快捷命令
 ## 操作资料
 
 - [HTTP 接口](docs/API.md)与[HTTP 示例请求](examples/actions.http)
+- [练习安排](docs/PRACTICE.md)（`arrange-practice` / `inspect-practice-plan` / `list-practice-plans`，端到端场景 `fixtures/practice-demo.json`）
 - [端到端演示](docs/SCENARIO.md)
 - [备份与恢复](docs/OPERATIONS.md)

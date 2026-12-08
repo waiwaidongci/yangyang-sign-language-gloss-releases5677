@@ -1,0 +1,63 @@
+@base = http://127.0.0.1:19805
+
+# 先导入并发布练习台账（fixtures/practice-campus-clips.json）
+POST {{base}}/v1/actions/stage-gloss-clips
+Content-Type: application/json
+
+< ../fixtures/practice-campus-clips.json
+
+###
+
+POST {{base}}/v1/actions/publish-gloss-index
+Content-Type: application/json
+
+{
+  "packet": "practice-east-ledger",
+  "expected_version": 0
+}
+
+###
+
+# 东区班练习安排：期望 status=verified，primary_record_id=east-greeting-full
+POST {{base}}/v1/actions/arrange-practice
+Content-Type: application/json
+
+{
+  "plan": "east-week-01",
+  "campus": "east",
+  "shape": "flat",
+  "place": "neutral",
+  "movement": ["outward", "twist", "hold"]
+}
+
+###
+
+# 重试同一安排：created=false，不新增记录
+POST {{base}}/v1/actions/arrange-practice
+Content-Type: application/json
+
+{
+  "plan": "east-week-01",
+  "campus": "east",
+  "shape": "flat",
+  "place": "neutral",
+  "movement": ["outward", "twist", "hold"]
+}
+
+###
+
+# 回查原编号并对照当前证据
+POST {{base}}/v1/actions/inspect-practice-plan
+Content-Type: application/json
+
+{
+  "plan": "east-week-01"
+}
+
+###
+
+# 列出全部练习安排
+POST {{base}}/v1/actions/list-practice-plans
+Content-Type: application/json
+
+{}

@@ -1,0 +1,90 @@
+{
+  "packet": "practice-east-ledger",
+  "source": "East district practice arrangement ledger",
+  "entries": [
+    {
+      "id": "east-greeting-full",
+      "labels": ["greeting practice"],
+      "shape": "flat",
+      "place": "neutral",
+      "movement": ["outward", "twist", "hold"],
+      "variant": "east-campus",
+      "clip": "east-sheet-03",
+      "use": "course",
+      "start_ms": 1160,
+      "end_ms": 2870
+    },
+    {
+      "id": "east-greeting-tail-missing",
+      "labels": ["greeting practice"],
+      "shape": "flat",
+      "place": "neutral",
+      "movement": ["outward", "twist"],
+      "variant": "east-campus",
+      "clip": "east-sheet-04",
+      "use": "course",
+      "start_ms": 1200,
+      "end_ms": 2050
+    },
+    {
+      "id": "east-greeting-head-only",
+      "labels": ["greeting practice"],
+      "shape": "flat",
+      "place": "neutral",
+      "movement": ["outward"],
+      "variant": "east-campus",
+      "clip": "east-sheet-05",
+      "use": "course",
+      "start_ms": 1200,
+      "end_ms": 1700
+    },
+    {
+      "id": "west-greeting-full",
+      "labels": ["greeting practice"],
+      "shape": "flat",
+      "place": "neutral",
+      "movement": ["outward", "twist", "hold"],
+      "variant": "west-campus",
+      "clip": "west-reference-4",
+      "use": "course",
+      "start_ms": 1160,
+      "end_ms": 2870
+    },
+    {
+      "id": "east-side-greeting",
+      "labels": ["greeting practice"],
+      "shape": "flat",
+      "place": "side",
+      "movement": ["up", "down"],
+      "variant": "east-campus",
+      "clip": "east-sheet-06",
+      "use": "course",
+      "start_ms": 1160,
+      "end_ms": 2400
+    },
+    {
+      "id": "west-face-wave",
+      "labels": ["face wave"],
+      "shape": "flat",
+      "place": "face",
+      "movement": ["arc", "twist"],
+      "variant": "west-campus",
+      "clip": "west-face-2",
+      "use": "course",
+      "start_ms": 1000,
+      "end_ms": 2200
+    },
+    {
+      "id": "east-bad-timecode",
+      "labels": ["greeting practice"],
+      "shape": "flat",
+      "place": "neutral",
+      "movement": ["outward", "twist", "hold"],
+      "variant": "east-campus",
+      "clip": "east-sheet-03",
+      "use": "course",
+      "start_ms": 2870,
+      "end_ms": 1160
+    }
+  ]
+}

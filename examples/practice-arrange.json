@@ -1,0 +1,8 @@
+{
+  "plan": "east-week-01",
+  "campus": "east",
+  "shape": "flat",
+  "place": "neutral",
+  "movement": ["outward", "twist", "hold"],
+  "use": "course"
+}

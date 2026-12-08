@@ -1,0 +1,59 @@
+{
+  "packet": "first-issue",
+  "source": "East practice film clips ledger 3",
+  "entries": [
+    {
+      "id": "neutral-turn",
+      "labels": [
+        "greeting variation"
+      ],
+      "shape": "flat",
+      "place": "neutral",
+      "movement": [
+        "outward",
+        "twist",
+        "hold"
+      ],
+      "variant": "east-campus",
+      "clip": "beginner-sheet-3",
+      "use": "course",
+      "start_ms": 1160,
+      "end_ms": 2870
+    },
+    {
+      "id": "side-turn",
+      "labels": [
+        "greeting variation"
+      ],
+      "shape": "flat",
+      "place": "side",
+      "movement": [
+        "up",
+        "down"
+      ],
+      "variant": "west-campus",
+      "clip": "west-reference-4",
+      "use": "course",
+      "start_ms": 1160,
+      "end_ms": 2870
+    },
+    {
+      "id": "bad-timecode",
+      "labels": [
+        "greeting variation"
+      ],
+      "shape": "flat",
+      "place": "neutral",
+      "movement": [
+        "outward",
+        "twist",
+        "hold"
+      ],
+      "variant": "east-campus",
+      "clip": "beginner-sheet-3",
+      "use": "course",
+      "start_ms": 1160,
+      "end_ms": 100
+    }
+  ]
+}

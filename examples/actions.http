@@ -1,0 +1,112 @@
+@base = http://127.0.0.1:19805
+
+GET {{base}}/health
+
+###
+
+GET {{base}}/v1/actions
+
+###
+
+# 1. Expected HTTP 200
+POST {{base}}/v1/actions/stage-gloss-clips
+Content-Type: application/json
+
+{
+  "packet": "first-issue",
+  "source": "East practice film clips ledger 3",
+  "entries": [
+    {
+      "id": "neutral-turn",
+      "labels": [
+        "greeting variation"
+      ],
+      "shape": "flat",
+      "place": "neutral",
+      "movement": [
+        "outward",
+        "twist",
+        "hold"
+      ],
+      "variant": "east-campus",
+      "clip": "beginner-sheet-3",
+      "use": "course",
+      "start_ms": 1160,
+      "end_ms": 2870
+    },
+    {
+      "id": "side-turn",
+      "labels": [
+        "greeting variation"
+      ],
+      "shape": "flat",
+      "place": "side",
+      "movement": [
+        "up",
+        "down"
+      ],
+      "variant": "west-campus",
+      "clip": "west-reference-4",
+      "use": "course",
+      "start_ms": 1160,
+      "end_ms": 2870
+    },
+    {
+      "id": "bad-timecode",
+      "labels": [
+        "greeting variation"
+      ],
+      "shape": "flat",
+      "place": "neutral",
+      "movement": [
+        "outward",
+        "twist",
+        "hold"
+      ],
+      "variant": "east-campus",
+      "clip": "beginner-sheet-3",
+      "use": "course",
+      "start_ms": 1160,
+      "end_ms": 100
+    }
+  ]
+}
+
+###
+
+# 2. Expected HTTP 200
+POST {{base}}/v1/actions/show-source-rejections
+Content-Type: application/json
+
+{
+  "packet": "first-issue"
+}
+
+###
+
+# 3. Expected HTTP 200
+POST {{base}}/v1/actions/publish-gloss-index
+Content-Type: application/json
+
+{
+  "packet": "first-issue",
+  "expected_version": 0
+}
+
+###
+
+# 4. Expected HTTP 200
+POST {{base}}/v1/actions/locate-gloss-segment
+Content-Type: application/json
+
+{
+  "gloss": "Greeting variation",
+  "shape": "flat",
+  "place": "neutral",
+  "movement": [
+    "outward",
+    "twist",
+    "hold"
+  ],
+  "variant": "east-campus"
+}
